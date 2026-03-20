@@ -7,13 +7,13 @@
 </head>
 <body>
       <label for="">Enter Day Number</label> <br><br>
-      <input type=number id="day"> <br><br>
+      <input type="number" id="day"> <br><br>
       <p id="weekday"></p>
-      <button onclick="findWeekDay">Display</button>
+      <button onclick="findWeekDay()">Display</button>
 
       <script>
           function findWeekDay(){
-            const day = document.getElementById("day").value;
+            const day = Number(document.getElementById("day").value);
             switch(day){
                 case 0:
                     document.getElementById("weekday").innerHTML = "Sunday";
