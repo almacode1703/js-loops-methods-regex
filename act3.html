@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Weekday</title>
+</head>
+<body>
+      <label for="">Enter Day Number</label> <br><br>
+      <input type=number id="day"> <br><br>
+      <p id="weekday"></p>
+      <button onclick="findWeekDay">Display</button>
+
+      <script>
+          function findWeekDay(){
+            const day = document.getElementById("day").value;
+            switch(day){
+                case 0:
+                    document.getElementById("weekday").innerHTML = "Sunday";
+                    break;
+                case 1:
+                    document.getElementById("weekday").innerHTML = "Monday";
+                    break;
+                case 2:
+                    document.getElementById("weekday").innerHTML = "Tuesday";
+                    break;
+                case 3:
+                    document.getElementById("weekday").innerHTML = "Wednesday";
+                    break;
+                case 4:
+                    document.getElementById("weekday").innerHTML = "Thursday";
+                    break;
+                case 5:
+                    document.getElementById("weekday").innerHTML = "Friday";
+                    break;
+                case 6:
+                    document.getElementById("weekday").innerHTML = "Saturday";
+            }
+
+          }
+      </script>
+    
+</body>
+</html>
